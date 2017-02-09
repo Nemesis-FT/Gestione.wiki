@@ -1,0 +1,1 @@
+Manuale di Gestione versione 1.05
